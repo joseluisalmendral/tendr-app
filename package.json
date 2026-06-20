@@ -35,7 +35,7 @@
     "@opentelemetry/sdk-node": "^0.218.0",
     "@phosphor-icons/react": "^2.1.10",
     "@sentry/nextjs": "^10.57.0",
-    "@supabase/ssr": "^0.10.3",
+    "@supabase/ssr": "^0.12.0",
     "@supabase/supabase-js": "^2.107.0",
     "ai": "^6.0.197",
     "class-variance-authority": "^0.7.1",
